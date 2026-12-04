@@ -1,4 +1,4 @@
-# StudyNotes
+# StudyNotes+
 
 [![CI](https://github.com/ValeriiKravchenko/studynotes/actions/workflows/ci.yml/badge.svg)](https://github.com/ValeriiKravchenko/studynotes/actions/workflows/ci.yml)
 
